@@ -1,5 +1,5 @@
 /* 记账本 Service Worker —— 离线缓存，让 App 可安装、可离线使用 */
-const CACHE = "ledger-v1";
+const CACHE = "ledger-v2";
 const FILES = [
   "./", "./index.html", "./styles.css", "./app.js", "./manifest.json",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-180.png"
